@@ -1,7 +1,7 @@
 const http = require("http");
 http
   .createServer(function (req, res) {
-    res.write("Begai be bate");
+    res.write("Kur za CSKA");
     res.end();
   })
   .listen(3000);
